@@ -1,11 +1,10 @@
 # Team
 
 | | Name | GitHub | Owns |
-|---|---|---|---|
-| A | _Student A — fill in_ | `@...` | `features/auth`, `features/goals`, `core/api`, `app/`, release (signing, CHANGELOG, GitHub Releases) |
-| B | _Student B — fill in_ | `@...` | `features/rates`, `features/lessons`, `features/settings`, `core/storage`, `core/ui`, `tool/` |
+individual work
+|---|---|---|---| 
+| A | _Student A — Kenzhebay Zharkyn_ | `@...` | `features/auth`, `features/goals`, `core/api`, `app/`, release (signing, CHANGELOG, GitHub Releases) |
 
-Every pull request is reviewed and approved by the other person before merge.
 
 ## Backends
 | Purpose | Service | Base URL |
