@@ -10,7 +10,7 @@ individual work
 | Purpose | Service | Base URL |
 |---|---|---|
 | Catalogue (public) | ExchangeRate-API open access | `https://open.er-api.com/v6` |
-| Collection (CRUD) | MockAPI.io | `https://<project-id>.mockapi.io/api/v1` (resource `goals`) |
+| Collection (CRUD) | MockAPI.io | `https://6b1070aac997849d0c51ca16.mockapi.io/api/v1` (resource `goals`) |
 | Auth | DummyJSON | `https://dummyjson.com` |
 
 ### MockAPI resource `goals`
